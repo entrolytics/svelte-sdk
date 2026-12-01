@@ -5,6 +5,10 @@ All notable changes to this project are documented in this file. The format foll
 
 ## [Unreleased]
 
+### Removed
+
+- Automated test suite and the `test` script.
+
 ## [4.0.0] - 2026-11-28
 
 ### Breaking
