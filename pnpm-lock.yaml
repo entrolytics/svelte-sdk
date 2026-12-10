@@ -186,8 +186,8 @@ importers:
   .:
     dependencies:
       '@entrolytics/shared':
-        specifier: ^3.2.2
-        version: 3.2.2
+        specifier: ^3.2.4
+        version: 3.2.4
     devDependencies:
       oxfmt:
         specifier: ^0.82.0
@@ -207,8 +207,8 @@ importers:
 
 packages:
 
-  '@entrolytics/shared@3.2.2':
-    resolution: {integrity: sha512-+V0EgIAuIaMLnjU6LHuu7fJuGX0M/Q/BaGhfF72BRQBnpon7+/1bXVFMhscqgX9WXre9Vh9dbvEBG84A98VLJA==}
+  '@entrolytics/shared@3.2.4':
+    resolution: {integrity: sha512-7+Arx59Mvl1g1eVr/cUGFLX5z93EXE2pN0NogDjuAGOEDGGx4D30O7QvhZYFRbY5jCZy9R+D6SM4pDO7OEgogQ==}
 
   '@jridgewell/gen-mapping@0.3.13':
     resolution: {integrity: sha512-2kkt/7niJ6MgEPxF0bYdQ6etZaA+fQvDcLKckhy1yIQOzaoKjBBjSj63/aLVjYE3qhRt5dvM+uUyfCg6UKCBbA==}
@@ -881,7 +881,7 @@ packages:
 
 snapshots:
 
-  '@entrolytics/shared@3.2.2': {}
+  '@entrolytics/shared@3.2.4': {}
 
   '@jridgewell/gen-mapping@0.3.13':
     dependencies:
