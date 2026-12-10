@@ -56,10 +56,10 @@
     "@entrolytics/shared": "^3.2.2"
   },
   "devDependencies": {
-    "oxfmt": "^0.80.0",
-    "oxlint": "^1.95.0",
-    "svelte": "^5.59.2",
-    "tsdown": "^0.23.7",
+    "oxfmt": "^0.82.0",
+    "oxlint": "^1.97.0",
+    "svelte": "^5.60.2",
+    "tsdown": "^0.23.10",
     "typescript": "next"
   },
   "peerDependencies": {
@@ -68,5 +68,5 @@
   "engines": {
     "node": ">=24.22.3"
   },
-  "packageManager": "pnpm@12.24.0"
+  "packageManager": "pnpm@12.29.0"
 }
